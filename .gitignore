@@ -1,0 +1,13 @@
+target/
+*.class
+*.log
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+# Downloaded key files: never commit them.
+link-oauth-client*.json
+link-service-key*.json
